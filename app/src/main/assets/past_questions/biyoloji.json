@@ -1,0 +1,956 @@
+[
+  {
+    "number": 1,
+    "year": 2025,
+    "topic": "Biyoloji ve Canlıların Ortak Özellikleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q001.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 2,
+    "year": 2019,
+    "topic": "Canlıların Yapısında Bulunan Temel Bileşikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q002.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 3,
+    "year": 2020,
+    "topic": "Canlıların Yapısında Bulunan Temel Bileşikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q003.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 4,
+    "year": 2021,
+    "topic": "Canlıların Yapısında Bulunan Temel Bileşikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q004.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 5,
+    "year": 2022,
+    "topic": "Canlıların Yapısında Bulunan Temel Bileşikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q005.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 6,
+    "year": 2023,
+    "topic": "Canlıların Yapısında Bulunan Temel Bileşikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/biyoloji/q006.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 7,
+    "year": 2024,
+    "topic": "Canlıların Yapısında Bulunan Temel Bileşikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q007.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 8,
+    "year": 2026,
+    "topic": "Canlıların Yapısında Bulunan Temel Bileşikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q008.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 9,
+    "year": 2018,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q009.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 10,
+    "year": 2018,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q010.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 11,
+    "year": 2019,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q011.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 12,
+    "year": 2020,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q012.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 13,
+    "year": 2021,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/biyoloji/q013.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 14,
+    "year": 2022,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q014.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 15,
+    "year": 2023,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q015.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 16,
+    "year": 2024,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q016.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 17,
+    "year": 2025,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q017.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 18,
+    "year": 2026,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/biyoloji/q018.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 19,
+    "year": 2026,
+    "topic": "Hücre",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q019.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 20,
+    "year": 2020,
+    "topic": "Canlıların Çeşitliliği ve Sınıflandırılması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q020.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 21,
+    "year": 2021,
+    "topic": "Canlıların Çeşitliliği ve Sınıflandırılması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q021.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 22,
+    "year": 2024,
+    "topic": "Canlıların Çeşitliliği ve Sınıflandırılması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/biyoloji/q022.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 23,
+    "year": 2018,
+    "topic": "Canlı Âlemleri ve Özellikleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q023.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 24,
+    "year": 2019,
+    "topic": "Canlı Âlemleri ve Özellikleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q024.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 25,
+    "year": 2022,
+    "topic": "Canlı Âlemleri ve Özellikleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q025.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 26,
+    "year": 2023,
+    "topic": "Canlı Âlemleri ve Özellikleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q026.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 27,
+    "year": 2025,
+    "topic": "Canlı Âlemleri ve Özellikleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/biyoloji/q027.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 28,
+    "year": 2018,
+    "topic": "Mitoz ve Eşeysiz Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q028.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 29,
+    "year": 2019,
+    "topic": "Mitoz ve Eşeysiz Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q029.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 30,
+    "year": 2023,
+    "topic": "Mitoz ve Eşeysiz Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q030.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 31,
+    "year": 2024,
+    "topic": "Mitoz ve Eşeysiz Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q031.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 32,
+    "year": 2025,
+    "topic": "Mitoz ve Eşeysiz Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q032.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 33,
+    "year": 2020,
+    "topic": "Mayoz ve Eşeyli Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q033.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 34,
+    "year": 2021,
+    "topic": "Mayoz ve Eşeyli Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q034.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 35,
+    "year": 2022,
+    "topic": "Mayoz ve Eşeyli Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q035.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 36,
+    "year": 2026,
+    "topic": "Mayoz ve Eşeyli Üreme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/biyoloji/q036.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 37,
+    "year": 2018,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q037.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 38,
+    "year": 2019,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q038.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 39,
+    "year": 2020,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q039.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 40,
+    "year": 2021,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q040.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 41,
+    "year": 2022,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q041.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 42,
+    "year": 2023,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q042.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 43,
+    "year": 2024,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q043.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 44,
+    "year": 2025,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q044.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 45,
+    "year": 2026,
+    "topic": "Kalıtım ve Biyolojik Çeşitlilik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/biyoloji/q045.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 46,
+    "year": 2019,
+    "topic": "Ekosistem Ekolojisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q046.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 47,
+    "year": 2021,
+    "topic": "Ekosistem Ekolojisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q047.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 48,
+    "year": 2023,
+    "topic": "Ekosistem Ekolojisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/biyoloji/q048.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 49,
+    "year": 2024,
+    "topic": "Ekosistem Ekolojisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q049.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 50,
+    "year": 2020,
+    "topic": "Doğal Kaynaklar ve Biyolojik Çeşitliliğin Korunması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q050.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 51,
+    "year": 2022,
+    "topic": "Doğal Kaynaklar ve Biyolojik Çeşitliliğin Korunması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q051.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 52,
+    "year": 2025,
+    "topic": "Doğal Kaynaklar ve Biyolojik Çeşitliliğin Korunması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/biyoloji/q052.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 53,
+    "year": 2026,
+    "topic": "Doğal Kaynaklar ve Biyolojik Çeşitliliğin Korunması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/biyoloji/q053.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  }
+]

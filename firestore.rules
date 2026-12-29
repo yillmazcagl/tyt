@@ -1,0 +1,200 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isValidDateKey(val) {
+      return val is string && val.size() == 10 && val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    // 1. DailyProgress validator
+    function isValidDailyProgress(data, userId) {
+      return data.userId == userId &&
+        isValidDateKey(data.dateKey) &&
+        data.completedTaskIds is list &&
+        data.completedTaskIds.size() <= 30 &&
+        (data.completedTaskIds.size() == 0 || data.completedTaskIds[0] is string) &&
+        data.completedCount is int &&
+        data.completedCount >= 0 &&
+        data.completedCount <= 30 &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    // 2. StudySession validator
+    function isValidStudySession(data, userId) {
+      return data.userId == userId &&
+        data.subject is string && data.subject.size() >= 1 && data.subject.size() <= 60 &&
+        data.durationMinutes is int && data.durationMinutes >= 1 && data.durationMinutes <= 600 &&
+        data.durationSeconds is int && data.durationSeconds >= 1 && data.durationSeconds <= 36000 &&
+        isValidDateKey(data.dateKey) &&
+        (!('note' in data) || data.note == null || (data.note is string && data.note.size() <= 300)) &&
+        isValidTimestamp(data.createdAt);
+    }
+
+    // 3. TrialExam validator
+    function isValidTrialExam(data, userId) {
+      return data.userId == userId &&
+        data.title is string && data.title.size() >= 1 && data.title.size() <= 100 &&
+        isValidDateKey(data.dateKey) &&
+        data.turkceCorrect is int && data.turkceCorrect >= 0 && data.turkceCorrect <= 40 &&
+        data.turkceWrong is int && data.turkceWrong >= 0 && data.turkceWrong <= 40 &&
+        (data.turkceCorrect + data.turkceWrong) <= 40 &&
+        data.matCorrect is int && data.matCorrect >= 0 && data.matCorrect <= 40 &&
+        data.matWrong is int && data.matWrong >= 0 && data.matWrong <= 40 &&
+        (data.matCorrect + data.matWrong) <= 40 &&
+        data.sosyalCorrect is int && data.sosyalCorrect >= 0 && data.sosyalCorrect <= 20 &&
+        data.sosyalWrong is int && data.sosyalWrong >= 0 && data.sosyalWrong <= 20 &&
+        (data.sosyalCorrect + data.sosyalWrong) <= 20 &&
+        data.fenCorrect is int && data.fenCorrect >= 0 && data.fenCorrect <= 20 &&
+        data.fenWrong is int && data.fenWrong >= 0 && data.fenWrong <= 20 &&
+        (data.fenCorrect + data.fenWrong) <= 20 &&
+        data.totalNet is number && data.totalNet >= -30 && data.totalNet <= 120 &&
+        (!('examType' in data) || (data.examType is string && data.examType.size() >= 1 && data.examType.size() <= 30)) &&
+        (!('weakTopics' in data) || (data.weakTopics is list && data.weakTopics.size() <= 40)) &&
+        isValidTimestamp(data.createdAt);
+    }
+
+    // 4. SmartNote validator
+    function isValidSmartNote(data, userId) {
+      return data.userId == userId &&
+        data.title is string && data.title.size() >= 1 && data.title.size() <= 120 &&
+        data.subject is string && data.subject.size() >= 1 && data.subject.size() <= 60 &&
+        data.content is string && data.content.size() >= 1 && data.content.size() <= 5000 &&
+        data.pinned is bool &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    // 5. TopicProgress validator
+    function isValidTopicProgress(data, userId) {
+      return data.userId == userId &&
+        data.subjectId is string && data.subjectId.size() >= 1 && data.subjectId.size() <= 40 &&
+        data.topicTitle is string && data.topicTitle.size() >= 1 && data.topicTitle.size() <= 120 &&
+        data.completed is bool &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    match /users/{userId} {
+      allow read, write: if false;
+
+      match /dailyProgress/{dateKey} {
+        allow list: if isOwner(userId);
+        allow get: if isOwner(userId) && isValidId(dateKey);
+        allow create: if isOwner(userId) &&
+          isValidId(dateKey) &&
+          incoming().keys().hasAll(['userId', 'dateKey', 'completedTaskIds', 'completedCount', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly(['userId', 'dateKey', 'completedTaskIds', 'completedCount', 'createdAt', 'updatedAt']) &&
+          incoming().dateKey == dateKey &&
+          isValidDailyProgress(incoming(), userId);
+        allow update: if isOwner(userId) &&
+          isValidId(dateKey) &&
+          isValidDailyProgress(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().dateKey == existing().dateKey &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['completedTaskIds', 'completedCount', 'updatedAt']);
+        allow delete: if isOwner(userId) && isValidId(dateKey);
+      }
+
+      match /studySessions/{sessionId} {
+        allow list: if isOwner(userId);
+        allow get: if isOwner(userId) && isValidId(sessionId);
+        allow create: if isOwner(userId) &&
+          isValidId(sessionId) &&
+          incoming().keys().hasAll(['userId', 'subject', 'durationMinutes', 'durationSeconds', 'dateKey', 'createdAt']) &&
+          incoming().keys().hasOnly(['userId', 'subject', 'durationMinutes', 'durationSeconds', 'dateKey', 'note', 'createdAt']) &&
+          isValidStudySession(incoming(), userId);
+        allow update: if isOwner(userId) &&
+          isValidId(sessionId) &&
+          isValidStudySession(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['subject', 'note']);
+        allow delete: if isOwner(userId) && isValidId(sessionId);
+      }
+
+      match /trialExams/{examId} {
+        allow list: if isOwner(userId);
+        allow get: if isOwner(userId) && isValidId(examId);
+        allow create: if isOwner(userId) &&
+          isValidId(examId) &&
+          incoming().keys().hasAll(['userId', 'title', 'dateKey', 'turkceCorrect', 'turkceWrong', 'matCorrect', 'matWrong', 'sosyalCorrect', 'sosyalWrong', 'fenCorrect', 'fenWrong', 'totalNet', 'createdAt']) &&
+          incoming().keys().hasOnly(['userId', 'title', 'dateKey', 'examType', 'weakTopics', 'turkceCorrect', 'turkceWrong', 'matCorrect', 'matWrong', 'sosyalCorrect', 'sosyalWrong', 'fenCorrect', 'fenWrong', 'totalNet', 'createdAt']) &&
+          isValidTrialExam(incoming(), userId);
+        allow update: if isOwner(userId) &&
+          isValidId(examId) &&
+          isValidTrialExam(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['title', 'dateKey', 'examType', 'weakTopics', 'turkceCorrect', 'turkceWrong', 'matCorrect', 'matWrong', 'sosyalCorrect', 'sosyalWrong', 'fenCorrect', 'fenWrong', 'totalNet']);
+        allow delete: if isOwner(userId) && isValidId(examId);
+      }
+
+      match /smartNotes/{noteId} {
+        allow list: if isOwner(userId);
+        allow get: if isOwner(userId) && isValidId(noteId);
+        allow create: if isOwner(userId) &&
+          isValidId(noteId) &&
+          incoming().keys().hasAll(['userId', 'title', 'subject', 'content', 'pinned', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly(['userId', 'title', 'subject', 'content', 'pinned', 'createdAt', 'updatedAt']) &&
+          isValidSmartNote(incoming(), userId);
+        allow update: if isOwner(userId) &&
+          isValidId(noteId) &&
+          isValidSmartNote(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['title', 'subject', 'content', 'pinned', 'updatedAt']);
+        allow delete: if isOwner(userId) && isValidId(noteId);
+      }
+
+      match /topicProgress/{topicId} {
+        allow list: if isOwner(userId);
+        allow get: if isOwner(userId) && isValidId(topicId);
+        allow create: if isOwner(userId) &&
+          isValidId(topicId) &&
+          incoming().keys().hasAll(['userId', 'subjectId', 'topicTitle', 'completed', 'createdAt', 'updatedAt']) &&
+          incoming().keys().hasOnly(['userId', 'subjectId', 'topicTitle', 'completed', 'createdAt', 'updatedAt']) &&
+          isValidTopicProgress(incoming(), userId);
+        allow update: if isOwner(userId) &&
+          isValidId(topicId) &&
+          isValidTopicProgress(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().subjectId == existing().subjectId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['completed', 'topicTitle', 'updatedAt']);
+        allow delete: if isOwner(userId) && isValidId(topicId);
+      }
+    }
+  }
+}

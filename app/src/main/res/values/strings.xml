@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Yılmaz TYT</string>
+    <string name="nav_bugun">Bugün</string>
+    <string name="nav_dersler">Dersler</string>
+    <string name="nav_program">Program</string>
+    <string name="nav_analiz">Analiz</string>
+    <string name="nav_osym">ÖSYM</string>
+    <string name="nav_haftalik">Haftalık</string>
+    <string name="sign_in_google">Google ile Giriş Yap</string>
+    <string name="sign_in_phone">Telefon Numarası ile Giriş</string>
+    <string name="sign_out">Çıkış Yap</string>
+    <string name="reminders_title">Çalışma Bildirimleri</string>
+    <string name="daily_plan_title">Günlük programım</string>
+    <string name="weekly_analysis_title">Haftalık analiz</string>
+    <string name="exam_analysis_title">Deneme analizi</string>
+    <string name="stopwatch_title">Kronometre</string>
+    <string name="smart_notebook_title">Akıllı defter</string>
+    <string name="add_exam_cta">Deneme ekle</string>
+    <string name="first_exam_prompt">İlk denemeni ekle</string>
+    <string name="meb_resources_title">MEB kaynakları</string>
+    <string name="weekly_study_caption">Süreler kaydedilen kronometre oturumlarından hesaplanır.</string>
+</resources>

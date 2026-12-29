@@ -1,0 +1,7182 @@
+[
+  {
+    "number": 1,
+    "year": 2018,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q001.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Oran - Orantı"
+  },
+  {
+    "number": 2,
+    "year": 2018,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q002.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 3,
+    "year": 2018,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q003.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 4,
+    "year": 2018,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q004.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 5,
+    "year": 2018,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q005.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 6,
+    "year": 2019,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q006.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 7,
+    "year": 2019,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q007.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 8,
+    "year": 2019,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q008.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 9,
+    "year": 2019,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q009.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 10,
+    "year": 2019,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q010.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 11,
+    "year": 2019,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q011.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 12,
+    "year": 2020,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q012.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 13,
+    "year": 2020,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q013.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 14,
+    "year": 2020,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q014.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 15,
+    "year": 2020,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q015.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 16,
+    "year": 2021,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "Beyza; mutfak tartısıyla bir su bardağını önce boş bir şekilde, ardından tamamen suyla dolu ve son olarak da içinde bir miktar suyla tartıyor. Aşağıda bu tartma işlemlerinin gram türünden sonuçları gösterilmiştir. 280 400 355\nBuna göre, son tartma işleminde bardağın kaçta kaçı doludur? 1 2 3 4 5",
+    "options": [
+      "A seçeneği (şekil / grafik)",
+      "2 · 3",
+      "C seçeneği (şekil / grafik)",
+      "5 · 7",
+      "8"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": null,
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 17,
+    "year": 2021,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "Bir markette seçtiği ürünleri satın almak için kasaya giden bir müşterinin tüm ürünlerinin adet ve birim fiyat bilgilerinin kasiyerin ekranındaki görünümü aşağıdaki gibidir: Ürün Birim Fiyatı (TL) Adet Çikolata 0,99/1,10 5/1 Süt Ekmek 1,25 3 Bu ürünler için kasiyere 10 TL veren bir müşterinin kasiyerden alacağı para üstü kaç TL’dir?",
+    "options": [
+      "0,2",
+      "0,4",
+      "0,8",
+      "1",
+      "1,2"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": null,
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 18,
+    "year": 2021,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "Kentlerdeki okul sayılarını artırmak için 11 kentte bir proje düzenlenmiştir. Bu 11 kentin her birinin 12 ilçesi projeye dâhil edilmiştir. Her bir ilçeye de her katında 7 derslik olan 2 katlı 13 okul yapılmıştır.\nBuna göre, bu proje kapsamında yapılan toplam derslik sayısı kaçtır? 13! 14! 14! 15! 15!",
+    "options": [
+      "10!",
+      "9!",
+      "10!",
+      "9!",
+      "10!"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": null,
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 19,
+    "year": 2021,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "n bir doğal sayı olmak üzere, 10 −22 3 doğal sayısının rakamları toplamı 44’tür.\nBuna göre, n kaçtır?",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": null,
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 20,
+    "year": 2021,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q020.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 21,
+    "year": 2022,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q021.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Oran - Orantı"
+  },
+  {
+    "number": 22,
+    "year": 2022,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q022.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 23,
+    "year": 2022,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q023.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 24,
+    "year": 2022,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q024.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 25,
+    "year": 2022,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q025.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 26,
+    "year": 2022,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q026.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 27,
+    "year": 2022,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q027.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 28,
+    "year": 2023,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q028.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 29,
+    "year": 2023,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q029.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 30,
+    "year": 2023,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q030.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 31,
+    "year": 2023,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q031.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 32,
+    "year": 2023,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q032.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 33,
+    "year": 2023,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q033.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 34,
+    "year": 2024,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q034.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 35,
+    "year": 2024,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q035.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 36,
+    "year": 2024,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q036.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 37,
+    "year": 2024,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q037.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 38,
+    "year": 2024,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q038.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 39,
+    "year": 2024,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q039.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 40,
+    "year": 2025,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q040.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 41,
+    "year": 2025,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q041.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 42,
+    "year": 2025,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q042.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 43,
+    "year": 2025,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q043.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 44,
+    "year": 2025,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q044.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 45,
+    "year": 2025,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q045.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 46,
+    "year": 2026,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q046.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 47,
+    "year": 2026,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q047.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Temel Kavramlar"
+  },
+  {
+    "number": 48,
+    "year": 2026,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q048.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Rasyonel Sayılar"
+  },
+  {
+    "number": 49,
+    "year": 2026,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q049.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 50,
+    "year": 2026,
+    "topic": "Denklem ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q050.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 51,
+    "year": 2019,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q051.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çember ve Daire"
+  },
+  {
+    "number": 52,
+    "year": 2020,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q052.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 53,
+    "year": 2021,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q053.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 54,
+    "year": 2022,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q054.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 55,
+    "year": 2023,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q055.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 56,
+    "year": 2023,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q056.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 57,
+    "year": 2024,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q057.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 58,
+    "year": 2024,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q058.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 59,
+    "year": 2025,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q059.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 60,
+    "year": 2026,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q060.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 61,
+    "year": 2026,
+    "topic": "Bölünebilme Kuralları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q061.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Bölme ve Bölünebilme"
+  },
+  {
+    "number": 62,
+    "year": 2018,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q062.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 63,
+    "year": 2018,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q063.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 64,
+    "year": 2018,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q064.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 65,
+    "year": 2018,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q065.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 66,
+    "year": 2018,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q066.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çember ve Daire"
+  },
+  {
+    "number": 67,
+    "year": 2019,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q067.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 68,
+    "year": 2019,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q068.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 69,
+    "year": 2019,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q069.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 70,
+    "year": 2019,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q070.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çember ve Daire"
+  },
+  {
+    "number": 71,
+    "year": 2020,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q071.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 72,
+    "year": 2020,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q072.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 73,
+    "year": 2020,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q073.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 74,
+    "year": 2021,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q074.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 75,
+    "year": 2021,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q075.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 76,
+    "year": 2021,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q076.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 77,
+    "year": 2021,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q077.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 78,
+    "year": 2022,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q078.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Mutlak Değer"
+  },
+  {
+    "number": 79,
+    "year": 2023,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q079.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 80,
+    "year": 2023,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q080.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 81,
+    "year": 2024,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q081.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Sayı Basamakları"
+  },
+  {
+    "number": 82,
+    "year": 2024,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q082.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 83,
+    "year": 2025,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q083.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 84,
+    "year": 2025,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q084.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 85,
+    "year": 2025,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q085.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Mutlak Değer"
+  },
+  {
+    "number": 86,
+    "year": 2025,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q086.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 87,
+    "year": 2026,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q087.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Basit Eşitsizlikler"
+  },
+  {
+    "number": 88,
+    "year": 2026,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q088.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 89,
+    "year": 2026,
+    "topic": "Birinci Dereceden Denklemler ve Eşitsizlikler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q089.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "1. Dereceden Denklemler"
+  },
+  {
+    "number": 90,
+    "year": 2018,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q090.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 91,
+    "year": 2018,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q091.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 92,
+    "year": 2019,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q092.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 93,
+    "year": 2019,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q093.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Köklü İfadeler"
+  },
+  {
+    "number": 94,
+    "year": 2020,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q094.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 95,
+    "year": 2020,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q095.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 96,
+    "year": 2021,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q096.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 97,
+    "year": 2021,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q097.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Köklü İfadeler"
+  },
+  {
+    "number": 98,
+    "year": 2022,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q098.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 99,
+    "year": 2022,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q099.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 100,
+    "year": 2023,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q100.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 101,
+    "year": 2023,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q101.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 102,
+    "year": 2024,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q102.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 103,
+    "year": 2024,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q103.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 104,
+    "year": 2025,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q104.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 105,
+    "year": 2025,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q105.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 106,
+    "year": 2026,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q106.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 107,
+    "year": 2026,
+    "topic": "Üslü İfadeler ve Denklemler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q107.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "ilk_12",
+    "subtopic": "Üslü İfadeler"
+  },
+  {
+    "number": 108,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q108.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 109,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q109.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 110,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q110.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 111,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q111.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 112,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q112.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 113,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q113.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 114,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q114.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 115,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q115.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 116,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q116.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 117,
+    "year": 2018,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q117.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 118,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q118.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 119,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q119.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 120,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q120.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 121,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q121.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 122,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q122.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 123,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q123.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Karışım ve İşçi Problemleri"
+  },
+  {
+    "number": 124,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q124.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 125,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q125.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 126,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q126.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 127,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q127.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 128,
+    "year": 2019,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q128.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 129,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q129.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 130,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q130.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 131,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q131.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 132,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q132.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 133,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q133.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 134,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q134.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 135,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q135.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 136,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q136.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Karışım ve İşçi Problemleri"
+  },
+  {
+    "number": 137,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q137.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 138,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q138.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 139,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q139.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 140,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q140.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Oran - Orantı Problemleri"
+  },
+  {
+    "number": 141,
+    "year": 2020,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q141.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 142,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q142.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Fonksiyonlar"
+  },
+  {
+    "number": 143,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q143.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 144,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q144.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 145,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q145.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 146,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q146.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 147,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q147.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 148,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q148.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 149,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q149.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 150,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q150.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 151,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q151.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 152,
+    "year": 2021,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q152.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Grafik ve Rutin Olmayan Problemler"
+  },
+  {
+    "number": 153,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q153.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 154,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q154.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 155,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q155.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 156,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q156.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 157,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q157.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 158,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q158.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 159,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q159.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 160,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q160.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 161,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q161.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Oran - Orantı Problemleri"
+  },
+  {
+    "number": 162,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q162.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Karışım ve İşçi Problemleri"
+  },
+  {
+    "number": 163,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q163.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Karışım ve İşçi Problemleri"
+  },
+  {
+    "number": 164,
+    "year": 2022,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q164.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 165,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q165.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 166,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q166.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 167,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q167.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 168,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q168.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 169,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q169.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 170,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q170.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 171,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q171.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 172,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q172.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Karışım ve İşçi Problemleri"
+  },
+  {
+    "number": 173,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q173.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 174,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q174.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 175,
+    "year": 2023,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q175.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 176,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q176.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 177,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q177.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 178,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q178.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 179,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q179.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 180,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q180.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 181,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q181.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 182,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q182.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 183,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q183.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Grafik ve Rutin Olmayan Problemler"
+  },
+  {
+    "number": 184,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q184.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 185,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q185.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 186,
+    "year": 2024,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q186.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Oran - Orantı Problemleri"
+  },
+  {
+    "number": 187,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q187.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 188,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q188.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 189,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q189.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 190,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q190.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 191,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q191.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 192,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q192.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 193,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q193.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 194,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q194.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 195,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q195.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 196,
+    "year": 2025,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q196.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 197,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q197.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Grafik ve Rutin Olmayan Problemler"
+  },
+  {
+    "number": 198,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q198.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 199,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q199.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yüzde ve Kâr - Zarar Problemleri"
+  },
+  {
+    "number": 200,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q200.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Oran - Orantı Problemleri"
+  },
+  {
+    "number": 201,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q201.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Yaş Problemleri"
+  },
+  {
+    "number": 202,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q202.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 203,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q203.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Hareket - Hız Problemleri"
+  },
+  {
+    "number": 204,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q204.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 205,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q205.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 206,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q206.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 207,
+    "year": 2026,
+    "topic": "Denklemler ve Eşitsizlikler ile İlgili Uygulamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q207.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "problemler",
+    "subtopic": "Sayı - Kesir Problemleri"
+  },
+  {
+    "number": 208,
+    "year": 2021,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q208.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Mantık"
+  },
+  {
+    "number": 209,
+    "year": 2022,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q209.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Mantık"
+  },
+  {
+    "number": 210,
+    "year": 2023,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q210.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Mantık"
+  },
+  {
+    "number": 211,
+    "year": 2024,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q211.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Mantık"
+  },
+  {
+    "number": 212,
+    "year": 2025,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q212.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Mantık"
+  },
+  {
+    "number": 213,
+    "year": 2026,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q213.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Mantık"
+  },
+  {
+    "number": 214,
+    "year": 2018,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q214.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 215,
+    "year": 2019,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q215.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 216,
+    "year": 2020,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q216.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 217,
+    "year": 2021,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q217.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 218,
+    "year": 2022,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q218.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 219,
+    "year": 2023,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q219.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 220,
+    "year": 2024,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q220.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 221,
+    "year": 2025,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q221.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 222,
+    "year": 2026,
+    "topic": "Mantık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q222.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Kümeler"
+  },
+  {
+    "number": 223,
+    "year": 2018,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q223.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 224,
+    "year": 2019,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q224.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 225,
+    "year": 2020,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q225.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 226,
+    "year": 2021,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q226.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 227,
+    "year": 2022,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q227.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 228,
+    "year": 2023,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q228.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 229,
+    "year": 2024,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q229.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 230,
+    "year": 2025,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q230.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 231,
+    "year": 2026,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q231.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 232,
+    "year": 2018,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q232.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 233,
+    "year": 2019,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q233.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 234,
+    "year": 2020,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q234.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 235,
+    "year": 2021,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q235.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 236,
+    "year": 2022,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q236.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 237,
+    "year": 2023,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q237.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 238,
+    "year": 2024,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q238.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 239,
+    "year": 2025,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q239.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 240,
+    "year": 2026,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q240.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 241,
+    "year": 2018,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q241.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 242,
+    "year": 2019,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q242.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 243,
+    "year": 2019,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q243.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 244,
+    "year": 2020,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q244.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 245,
+    "year": 2020,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q245.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 246,
+    "year": 2021,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q246.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 247,
+    "year": 2022,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q247.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 248,
+    "year": 2023,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q248.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 249,
+    "year": 2024,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q249.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 250,
+    "year": 2025,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q250.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 251,
+    "year": 2026,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q251.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 252,
+    "year": 2018,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q252.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 253,
+    "year": 2018,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q253.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 254,
+    "year": 2021,
+    "topic": "Sayma ve Olasılık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q254.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Sayma ve Olasılık"
+  },
+  {
+    "number": 255,
+    "year": 2018,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q255.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 256,
+    "year": 2018,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q256.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 257,
+    "year": 2019,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q257.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 258,
+    "year": 2019,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q258.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 259,
+    "year": 2020,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q259.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 260,
+    "year": 2020,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q260.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 261,
+    "year": 2021,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q261.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 262,
+    "year": 2022,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q262.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 263,
+    "year": 2022,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q263.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 264,
+    "year": 2023,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q264.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 265,
+    "year": 2023,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q265.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 266,
+    "year": 2024,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q266.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 267,
+    "year": 2024,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q267.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 268,
+    "year": 2025,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q268.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 269,
+    "year": 2025,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q269.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 270,
+    "year": 2026,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q270.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 271,
+    "year": 2026,
+    "topic": "Veri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q271.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Veri - İstatistik"
+  },
+  {
+    "number": 272,
+    "year": 2018,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q272.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 273,
+    "year": 2019,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q273.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 274,
+    "year": 2020,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q274.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 275,
+    "year": 2021,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q275.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 276,
+    "year": 2021,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q276.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 277,
+    "year": 2021,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q277.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 278,
+    "year": 2022,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q278.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 279,
+    "year": 2022,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q279.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 280,
+    "year": 2023,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q280.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 281,
+    "year": 2023,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q281.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 282,
+    "year": 2023,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q282.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 283,
+    "year": 2024,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q283.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 284,
+    "year": 2025,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q284.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 285,
+    "year": 2025,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q285.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 286,
+    "year": 2025,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q286.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 287,
+    "year": 2026,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q287.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 288,
+    "year": 2026,
+    "topic": "Üçgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q288.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 289,
+    "year": 2018,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q289.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 290,
+    "year": 2020,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q290.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 291,
+    "year": 2021,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q291.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 292,
+    "year": 2021,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q292.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 293,
+    "year": 2022,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q293.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 294,
+    "year": 2023,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q294.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 295,
+    "year": 2023,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q295.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 296,
+    "year": 2024,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q296.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 297,
+    "year": 2025,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q297.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 298,
+    "year": 2026,
+    "topic": "Üçgenlerde Eşlik ve Benzerlik",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q298.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 299,
+    "year": 2018,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q299.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 300,
+    "year": 2018,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q300.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 301,
+    "year": 2018,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q301.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 302,
+    "year": 2019,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q302.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 303,
+    "year": 2019,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q303.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 304,
+    "year": 2020,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q304.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 305,
+    "year": 2022,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q305.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 306,
+    "year": 2024,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q306.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 307,
+    "year": 2025,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q307.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 308,
+    "year": 2026,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q308.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 309,
+    "year": 2026,
+    "topic": "Dik Üçgen ve Trigonometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q309.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 310,
+    "year": 2022,
+    "topic": "Üçgenin Alanı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q310.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 311,
+    "year": 2024,
+    "topic": "Üçgenin Alanı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q311.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Üçgenler"
+  },
+  {
+    "number": 312,
+    "year": 2018,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q312.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 313,
+    "year": 2019,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q313.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 314,
+    "year": 2020,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q314.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 315,
+    "year": 2021,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q315.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 316,
+    "year": 2022,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q316.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 317,
+    "year": 2023,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q317.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 318,
+    "year": 2024,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q318.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 319,
+    "year": 2024,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q319.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 320,
+    "year": 2025,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q320.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 321,
+    "year": 2026,
+    "topic": "Dörtgenler ve Çokgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q321.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 322,
+    "year": 2018,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q322.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 323,
+    "year": 2018,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q323.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 324,
+    "year": 2019,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q324.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 325,
+    "year": 2019,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q325.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 326,
+    "year": 2020,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q326.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 327,
+    "year": 2020,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q327.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 328,
+    "year": 2020,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q328.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 329,
+    "year": 2020,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q329.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 330,
+    "year": 2021,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q330.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 331,
+    "year": 2021,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q331.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 332,
+    "year": 2022,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q332.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 333,
+    "year": 2022,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q333.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 334,
+    "year": 2023,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q334.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 335,
+    "year": 2023,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q335.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 336,
+    "year": 2024,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q336.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 337,
+    "year": 2024,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q337.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 338,
+    "year": 2025,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q338.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 339,
+    "year": 2025,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q339.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 340,
+    "year": 2026,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q340.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 341,
+    "year": 2026,
+    "topic": "Özel Dörtgenler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q341.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çokgenler ve Dörtgenler"
+  },
+  {
+    "number": 342,
+    "year": 2018,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q342.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 343,
+    "year": 2018,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q343.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çember ve Daire"
+  },
+  {
+    "number": 344,
+    "year": 2019,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q344.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 345,
+    "year": 2019,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q345.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 346,
+    "year": 2020,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q346.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 347,
+    "year": 2020,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q347.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 348,
+    "year": 2021,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/mat/q348.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 349,
+    "year": 2021,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q349.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 350,
+    "year": 2022,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q350.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 351,
+    "year": 2022,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/mat/q351.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Çember ve Daire"
+  },
+  {
+    "number": 352,
+    "year": 2023,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q352.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 353,
+    "year": 2023,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q353.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 354,
+    "year": 2024,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q354.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 355,
+    "year": 2024,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/mat/q355.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 356,
+    "year": 2025,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/mat/q356.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 357,
+    "year": 2025,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q357.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 358,
+    "year": 2026,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q358.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  },
+  {
+    "number": 359,
+    "year": 2026,
+    "topic": "Uzay Geometri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/mat/q359.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": "",
+    "categoryGroup": "diger_konular",
+    "subtopic": "Katı Cisimler"
+  }
+]

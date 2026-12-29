@@ -1,0 +1,1136 @@
+[
+  {
+    "number": 1,
+    "year": 2018,
+    "topic": "Fizik Biliminin Önemi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q001.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 2,
+    "year": 2020,
+    "topic": "Fiziksel Niceliklerin Sınıflandırılması",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q002.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 3,
+    "year": 2019,
+    "topic": "Madde ve Özkütle",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q003.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 4,
+    "year": 2022,
+    "topic": "Madde ve Özkütle",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q004.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 5,
+    "year": 2023,
+    "topic": "Madde ve Özkütle",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q005.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 6,
+    "year": 2024,
+    "topic": "Madde ve Özkütle",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q006.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 7,
+    "year": 2025,
+    "topic": "Madde ve Özkütle",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q007.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 8,
+    "year": 2026,
+    "topic": "Madde ve Özkütle",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q008.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 9,
+    "year": 2021,
+    "topic": "Yapışma ve Birbirini Tutma",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q009.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 10,
+    "year": 2018,
+    "topic": "Hareket",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q010.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 11,
+    "year": 2019,
+    "topic": "Hareket",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q011.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 12,
+    "year": 2023,
+    "topic": "Hareket",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q012.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 13,
+    "year": 2025,
+    "topic": "Hareket",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q013.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 14,
+    "year": 2026,
+    "topic": "Hareket",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q014.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 15,
+    "year": 2020,
+    "topic": "Kuvvet",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q015.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 16,
+    "year": 2025,
+    "topic": "Kuvvet",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q016.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 17,
+    "year": 2021,
+    "topic": "Newton’ın Hareket Yasaları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q017.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 18,
+    "year": 2022,
+    "topic": "Newton’ın Hareket Yasaları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q018.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 19,
+    "year": 2024,
+    "topic": "Sürtünme Kuvveti",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q019.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 20,
+    "year": 2019,
+    "topic": "İş, Güç ve Enerji",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q020.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 21,
+    "year": 2018,
+    "topic": "Isı ve Sıcaklık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q021.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 22,
+    "year": 2025,
+    "topic": "Isı ve Sıcaklık",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q022.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 23,
+    "year": 2024,
+    "topic": "Isıl Denge",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q023.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 24,
+    "year": 2026,
+    "topic": "Isıl Denge",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q024.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 25,
+    "year": 2021,
+    "topic": "Enerji İletim Yolları ve Enerji İletim Hızı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q025.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 26,
+    "year": 2022,
+    "topic": "Enerji İletim Yolları ve Enerji İletim Hızı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q026.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 27,
+    "year": 2023,
+    "topic": "Enerji İletim Yolları ve Enerji İletim Hızı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q027.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 28,
+    "year": 2019,
+    "topic": "Genleşme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q028.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 29,
+    "year": 2020,
+    "topic": "Genleşme",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q029.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 30,
+    "year": 2018,
+    "topic": "Elektrik Yükleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q030.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 31,
+    "year": 2025,
+    "topic": "Elektrik Yükleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q031.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 32,
+    "year": 2022,
+    "topic": "Elektrik Yükleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q032.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 33,
+    "year": 2026,
+    "topic": "Elektrik Yükleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q033.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 34,
+    "year": 2023,
+    "topic": "Elektrik Devreleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q034.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 35,
+    "year": 2019,
+    "topic": "Elektrik Devreleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q035.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 36,
+    "year": 2020,
+    "topic": "Elektrik Devreleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q036.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 37,
+    "year": 2021,
+    "topic": "Elektrik Devreleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q037.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 38,
+    "year": 2023,
+    "topic": "Elektrik Devreleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q038.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 39,
+    "year": 2024,
+    "topic": "Elektrik Devreleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q039.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 40,
+    "year": 2021,
+    "topic": "Basınç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q040.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 41,
+    "year": 2022,
+    "topic": "Basınç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q041.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 42,
+    "year": 2018,
+    "topic": "Kaldırma Kuvveti",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q042.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 43,
+    "year": 2020,
+    "topic": "Kaldırma Kuvveti",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q043.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 44,
+    "year": 2024,
+    "topic": "Kaldırma Kuvveti",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q044.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 45,
+    "year": 2026,
+    "topic": "Kaldırma Kuvveti",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q045.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 46,
+    "year": 2020,
+    "topic": "Dalgalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q046.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 47,
+    "year": 2021,
+    "topic": "Dalgalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q047.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 48,
+    "year": 2025,
+    "topic": "Dalgalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q048.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 49,
+    "year": 2024,
+    "topic": "Yay Dalgası",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q049.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 50,
+    "year": 2022,
+    "topic": "Su Dalgası",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q050.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 51,
+    "year": 2026,
+    "topic": "Su Dalgası",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q051.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 52,
+    "year": 2018,
+    "topic": "Aydınlanma",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/fizik/q052.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 53,
+    "year": 2019,
+    "topic": "Aydınlanma",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q053.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 54,
+    "year": 2023,
+    "topic": "Aydınlanma",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q054.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 55,
+    "year": 2020,
+    "topic": "Düzlem Ayna",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q055.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 56,
+    "year": 2022,
+    "topic": "Düzlem Ayna",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q056.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 57,
+    "year": 2023,
+    "topic": "Küresel Aynalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q057.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 58,
+    "year": 2026,
+    "topic": "Küresel Aynalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/fizik/q058.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 59,
+    "year": 2018,
+    "topic": "Kırılma",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q059.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 60,
+    "year": 2025,
+    "topic": "Kırılma",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/fizik/q060.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 61,
+    "year": 2021,
+    "topic": "Mercekler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q061.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 62,
+    "year": 2024,
+    "topic": "Mercekler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/fizik/q062.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 63,
+    "year": 2019,
+    "topic": "Renk",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/fizik/q063.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  }
+]

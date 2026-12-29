@@ -1,0 +1,1100 @@
+[
+  {
+    "number": 1,
+    "year": 2022,
+    "topic": "Kimya Disiplinleri ve Kimyacıların Çalışma Alanları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q001.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 2,
+    "year": 2019,
+    "topic": "Kimyanın Sembolik Dili",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q002.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 3,
+    "year": 2021,
+    "topic": "Kimyanın Sembolik Dili",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q003.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 4,
+    "year": 2023,
+    "topic": "Kimyanın Sembolik Dili",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q004.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 5,
+    "year": 2025,
+    "topic": "Kimyanın Sembolik Dili",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q005.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 6,
+    "year": 2020,
+    "topic": "Kimya Uygulamalarında İş Sağlığı ve Güvenliği",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q006.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 7,
+    "year": 2024,
+    "topic": "Kimya Uygulamalarında İş Sağlığı ve Güvenliği",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q007.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 8,
+    "year": 2024,
+    "topic": "Atom Modelleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q008.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 9,
+    "year": 2019,
+    "topic": "Atomun Yapısı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q009.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 10,
+    "year": 2023,
+    "topic": "Atomun Yapısı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q010.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 11,
+    "year": 2026,
+    "topic": "Atomun Yapısı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q011.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 12,
+    "year": 2018,
+    "topic": "Periyodik Sistem",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q012.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 13,
+    "year": 2019,
+    "topic": "Periyodik Sistem",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q013.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 14,
+    "year": 2020,
+    "topic": "Periyodik Sistem",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q014.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 15,
+    "year": 2021,
+    "topic": "Periyodik Sistem",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q015.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 16,
+    "year": 2022,
+    "topic": "Periyodik Sistem",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q016.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 17,
+    "year": 2025,
+    "topic": "Periyodik Sistem",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q017.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 18,
+    "year": 2018,
+    "topic": "Güçlü Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q018.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 19,
+    "year": 2020,
+    "topic": "Güçlü Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q019.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 20,
+    "year": 2021,
+    "topic": "Güçlü Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q020.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 21,
+    "year": 2022,
+    "topic": "Güçlü Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q021.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 22,
+    "year": 2026,
+    "topic": "Güçlü Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q022.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 23,
+    "year": 2026,
+    "topic": "Güçlü Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q023.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 24,
+    "year": 2019,
+    "topic": "Zayıf Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q024.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 25,
+    "year": 2024,
+    "topic": "Zayıf Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q025.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 26,
+    "year": 2025,
+    "topic": "Zayıf Etkileşimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q026.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 27,
+    "year": 2023,
+    "topic": "Fiziksel ve Kimyasal Değişimler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q027.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 28,
+    "year": 2018,
+    "topic": "Sıvılar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q028.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 29,
+    "year": 2020,
+    "topic": "Sıvılar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q029.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 30,
+    "year": 2021,
+    "topic": "Sıvılar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q030.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 31,
+    "year": 2022,
+    "topic": "Sıvılar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q031.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 32,
+    "year": 2024,
+    "topic": "Sıvılar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q032.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 33,
+    "year": 2025,
+    "topic": "Sıvılar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q033.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 34,
+    "year": 2026,
+    "topic": "Sıvılar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q034.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 35,
+    "year": 2023,
+    "topic": "Gazlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q035.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 36,
+    "year": 2018,
+    "topic": "Kimyanın Temel Kanunları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q036.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 37,
+    "year": 2022,
+    "topic": "Kimyanın Temel Kanunları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q037.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 38,
+    "year": 2023,
+    "topic": "Mol Kavramı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q038.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 39,
+    "year": 2024,
+    "topic": "Mol Kavramı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q039.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 40,
+    "year": 2021,
+    "topic": "Kimyasal Tepkimelerde Hesaplamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q040.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 41,
+    "year": 2025,
+    "topic": "Kimyasal Tepkimelerde Hesaplamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q041.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 42,
+    "year": 2026,
+    "topic": "Kimyasal Tepkimelerde Hesaplamalar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q042.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 43,
+    "year": 2018,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q043.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 44,
+    "year": 2019,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q044.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 45,
+    "year": 2020,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q045.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 46,
+    "year": 2021,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q046.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 47,
+    "year": 2022,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q047.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 48,
+    "year": 2024,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q048.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 49,
+    "year": 2025,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/kimya/q049.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 50,
+    "year": 2026,
+    "topic": "Homojen ve Heterojen Karışımlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q050.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 51,
+    "year": 2023,
+    "topic": "Ayırma ve Saflaştırma Teknikleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q051.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 52,
+    "year": 2022,
+    "topic": "Asitler ve Bazlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q052.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 53,
+    "year": 2023,
+    "topic": "Asitler ve Bazlar",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q053.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 54,
+    "year": 2019,
+    "topic": "Asitlerin ve Bazların Tepkimeleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q054.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 55,
+    "year": 2020,
+    "topic": "Asitlerin ve Bazların Tepkimeleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q055.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 56,
+    "year": 2020,
+    "topic": "Asitlerin ve Bazların Tepkimeleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q056.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 57,
+    "year": 2021,
+    "topic": "Asitlerin ve Bazların Tepkimeleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q057.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 58,
+    "year": 2024,
+    "topic": "Asitlerin ve Bazların Tepkimeleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/kimya/q058.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 59,
+    "year": 2025,
+    "topic": "Asitlerin ve Bazların Tepkimeleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/kimya/q059.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 60,
+    "year": 2026,
+    "topic": "Asitlerin ve Bazların Tepkimeleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/kimya/q060.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 61,
+    "year": 2019,
+    "topic": "Yaygın Günlük Hayat Kimyasalları",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/kimya/q061.webp",
+    "tactic": "",
+    "diagramType": null,
+    "diagramCaption": ""
+  }
+]

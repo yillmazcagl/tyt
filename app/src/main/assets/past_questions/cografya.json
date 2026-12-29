@@ -1,0 +1,725 @@
+[
+  {
+    "number": 1,
+    "year": 2018,
+    "topic": "Coğrafya Bilimi ve Bölümlenmesi",
+    "stem": "Aşağıda, bir yörenin bazı doğal ve beşerî özellikleri verilmiştir.\n\n• Günlük ve yıllık sıcaklık farkları fazladır.\n\n• Kış mevsiminde karın yerde kalma süresi uzundur.\n\n• Sıcaklık farklarının fazla olması yörenin enerji ihtiyacını artırmaktadır.\n\n• Yaz sıcaklıklarına bağlı olarak tarımda sulamaya duyulan ihtiyaç fazladır.\n\nBu özellikler Coğrafya’nın aşağıdaki hangi alt dalı ile daha fazla ilgilidir?",
+    "options": [
+      "Hidrografya",
+      "Jeomorfoloji",
+      "Klimatoloji",
+      "Biyocoğrafya",
+      "Kartografya"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": null
+  },
+  {
+    "number": 2,
+    "year": 2019,
+    "topic": "Coğrafya Bilimi ve Bölümlenmesi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/cografya/q002.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 3,
+    "year": 2022,
+    "topic": "Coğrafya Bilimi ve Bölümlenmesi",
+    "stem": "Karstik bölgelerde topoğrafya yüzeyinde birbirine yakın çok sayıda dolinin bir arada bulunması delikli karst olarak tanımlanırken, tropikal bölgelerde koni şekilli karstik tepelerin yaygın olarak bulunması ise kuleli karst olarak adlandırılmaktadır.\n\nBu yer şekillerinin oluşumunu, gelişimini ve dağılışını inceleyen coğrafyanın alt dalı aşağıdakilerden hangisidir?",
+    "options": [
+      "Klimatoloji",
+      "Oseonografya",
+      "Jeomorfoloji",
+      "Kartografya",
+      "Biyocoğrafya"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": null
+  },
+  {
+    "number": 4,
+    "year": 2021,
+    "topic": "Dünya’nın Şekli ve Hareketleri",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/cografya/q004.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 5,
+    "year": 2022,
+    "topic": "Harita Okuryazarlığı",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/cografya/q005.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 6,
+    "year": 2018,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/cografya/q006.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 7,
+    "year": 2020,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "I. Atmosferdeki su buharının tamamına yakını bu katmanda bulunur.\n\nII. Canlıları Güneş’in zararlı ışınlarından koruyan ozon tabakası bu katmanda yer alır.\n\nIII. Bu katmanda sıcaklıklar genel olarak aşağıdan yukarıya doğru düşer.\n\nIV. Gazların bir kısmının bu katmanda iyonlara ayrılmasıyla radyo dalgaları yansıtılır.\n\nYukarıdakilerden hangileri troposferin özellikleri arasında yer alır?",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": null
+  },
+  {
+    "number": 8,
+    "year": 2021,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/cografya/q008.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 9,
+    "year": 2022,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/cografya/q009.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 10,
+    "year": 2023,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/cografya/q010.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 11,
+    "year": 2024,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "Doğal sistemleri oluşturan dört temel ortamdan biri olan atmosferin, yeryüzündeki canlı ve cansız unsurlar üzerinde çeşitli etkileri bulunmaktadır.\n\nBuna göre\n\nI. Canlı yaşamı için gerekli olan gaz bileşenlerini sağlar.\n\nII. Güneş enerjisinin doğrudan yeryüzüne ulaşmasını sağlar.\n\nIII. Gök taşlarının yeryüzüne ulaşmasını büyük oranda engeller.\n\nifadelerinden hangileri bu etkilere örnek gösterilemez?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": null
+  },
+  {
+    "number": 12,
+    "year": 2025,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "Yeryüzündeki sıcaklık dağılışını etkileyen faktörlerden biri de Güneş ışınlarının yere düşme açısıdır.\n\nAşağıdakilerden hangisi bu açıyı etkileyen faktörlerden biri değildir?",
+    "options": [
+      "Yeryüzü şekilleri",
+      "Okyanus akıntıları",
+      "Dünya’nın şekli",
+      "Dünya’nın eksen eğikliği",
+      "Dünya’nın günlük hareketi"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": null
+  },
+  {
+    "number": 13,
+    "year": 2026,
+    "topic": "Atmosfer ve İklim Bilgisi",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/cografya/q013.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 14,
+    "year": 2020,
+    "topic": "Dünya’nın Yapısı ve Oluşum Süreci",
+    "stem": "Suda kolay çözünen kayaçların bulunduğu yerlerde çözünme sonucunda çeşitli büyüklüklerde çanaklar oluşmaktadır. Obruk, dolin, uvala ve polye bu tür çanakların başlıcalarıdır. Zamanla bu çanakların sularla dolması sonucunda meydana gelen göllere ise karstik göller denilmektedir.\n\nBu göllerin aşağıdaki kayaç türlerinin hangisinin yaygın olduğu alanlarda daha fazla oluşması beklenir?",
+    "options": [
+      "Kireç taşı",
+      "Bazalt",
+      "Granit",
+      "Şist",
+      "Çakıl taşı"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": null
+  },
+  {
+    "number": 15,
+    "year": 2023,
+    "topic": "Dünya’nın Yapısı ve Oluşum Süreci",
+    "stem": "I. Bitki örtülerinin zayıf olması\n\nII. Nemli iklim bölgelerinde görülmeleri\n\nIII. Oluştukları kayacın dayanıklı olması\n\nYukarıdakilerden hangileri, oluşumlarında dönemlik akarsuların etkili olduğu ve üzerinde peribacası ile kırgıbayırların geliştiği alanların ortak özelliğidir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": null
+  },
+  {
+    "number": 16,
+    "year": 2026,
+    "topic": "Dünya’nın Yapısı ve Oluşum Süreci",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/cografya/q016.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 17,
+    "year": 2021,
+    "topic": "Su Kaynakları",
+    "stem": "Türkiye’de yer alan göllerin özellikleri ile ilgili,\n\nI. Ülke genelinde dengeli bir dağılıma sahiptir.\n\nII. Yükseklikleri, batıdan doğuya doğru genellikle artmaktadır.\n\nIII. Bazıları taşımacılık yapmaya elverişlidir.\n\nIV. Tamamı tektonik aktivitelere bağlı olarak gelişmiştir.\n\nifadelerinden hangileri doğrudur?",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": null
+  },
+  {
+    "number": 18,
+    "year": 2019,
+    "topic": "Bitkiler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": "past_figures/cografya/q018.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 19,
+    "year": 2024,
+    "topic": "Bitkiler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/cografya/q019.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 20,
+    "year": 2025,
+    "topic": "Bitkiler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/cografya/q020.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 21,
+    "year": 2018,
+    "topic": "Nüfus ve Göç",
+    "stem": "I. Nüfusun ülke içinde dengeli dağılması\n\nII. Beslenme sorunlarının yaşanması\n\nIII. İşsizlik sorunlarının artış göstermesi\n\nIV. Yaşlı nüfus oranının artması\n\nYukarıdakilerden hangileri, bir ülkede hızlı nüfus artışı sonucu oluşabilecek durumlar arasında gösterilebilir?",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": null
+  },
+  {
+    "number": 22,
+    "year": 2019,
+    "topic": "Nüfus ve Göç",
+    "stem": "Bir ülkenin istatistik kurumu tarafından yayımlanan raporunda, ülke nüfusunun ortalama yaşının 17 olduğu belirtilmiştir.\n\nBu ülkenin nüfusuyla ilgili olarak aşağıdakilerden hangisi söylenebilir?",
+    "options": [
+      "Doğum oranının yüksek olduğu",
+      "Yaşlı nüfus oranının yüksek olduğu",
+      "Ölüm oranının düşük olduğu",
+      "Gelişmiş bir ülke olduğu",
+      "Eğitim seviyesinin yüksek olduğu"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": null
+  },
+  {
+    "number": 23,
+    "year": 2019,
+    "topic": "Nüfus ve Göç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/cografya/q023.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 24,
+    "year": 2020,
+    "topic": "Nüfus ve Göç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/cografya/q024.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 25,
+    "year": 2021,
+    "topic": "Nüfus ve Göç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/cografya/q025.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 26,
+    "year": 2023,
+    "topic": "Nüfus ve Göç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/cografya/q026.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 27,
+    "year": 2024,
+    "topic": "Nüfus ve Göç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 0,
+    "assetImagePath": "past_figures/cografya/q027.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 28,
+    "year": 2025,
+    "topic": "Nüfus ve Göç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/cografya/q028.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 29,
+    "year": 2026,
+    "topic": "Nüfus ve Göç",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/cografya/q029.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 30,
+    "year": 2022,
+    "topic": "Ekonomik Faaliyetler",
+    "stem": "Bir araştırma için yapılan ankete katılanlar, yaptıkları işler hakkında şu bilgileri vermiştir:\n\nI. Katılımcı: Bir lisede öğretmen olarak görev yapıyorum.\n\nII. Katılımcı: Kendi arazimde seracılık yapmaktayım.\n\nIII. Katılımcı: Uluslararası bir yazılım şirketinde müdürüm.\n\nIV. Katılımcı: Bir otobüs firmasında şoförüm.\n\nV. Katılımcı: Bir tekstil fabrikasında işçiyim.\n\nBu bilgilere göre hangi katılımcının ikincil ekonomik faaliyet grubunda yer alan bir işte çalıştığı söylenebilir?",
+    "options": [
+      "I.",
+      "II.",
+      "III.",
+      "IV.",
+      "V."
+    ],
+    "correctIndex": 4,
+    "assetImagePath": null
+  },
+  {
+    "number": 31,
+    "year": 2018,
+    "topic": "Bölgeler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": "past_figures/cografya/q031.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 32,
+    "year": 2020,
+    "topic": "Bölgeler",
+    "stem": "Bölge sınırları, bölgeyi oluşturma amacı ve ölçütlerine göre değişiklik gösterebilir.\n\nSınırlardaki bu değişiklik;\n\nI. karasal iklim bölgesi,\n\nII. kuru tarım bölgesi,\n\nIII. karstik kayaçlar bölgesi,\n\nIV. serbest ticaret bölgesi\n\ntürlerinin hangilerinde daha kısa sürede gerçekleşebilir?",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": null
+  },
+  {
+    "number": 33,
+    "year": 2023,
+    "topic": "Bölgeler",
+    "stem": "Mekânı amaca göre sınıflandırıp sınırlandırarak çeşitli bölge türleri ayırt edilebilir. Bunlardan biri de hizmetlerin insanlara ulaştırılması ve mekânsal organizasyonun etkili olması amacıyla oluşturulan, belirli bir merkezden yönetilen işlevsel bölgelerdir.\n\nAşağıdakilerden hangisi sözü edilen bu bölgeye örnek gösterilebilir?",
+    "options": [
+      "Sık nüfuslu bölge",
+      "Akdeniz iklim bölgesi",
+      "Balıkçılık bölgesi",
+      "Sedir ormanı bölgesi",
+      "Kalkınma projesi bölgesi"
+    ],
+    "correctIndex": 4,
+    "assetImagePath": null
+  },
+  {
+    "number": 34,
+    "year": 2024,
+    "topic": "Bölgeler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/cografya/q034.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 35,
+    "year": 2025,
+    "topic": "Bölgeler",
+    "stem": "Şekilsel bölgeler, sahip oldukları doğal ve beşerî özellikleriyle diğer alanlardan ayrılmakta olup tek bir unsurun türdeşliğine bağlı olarak sınırlandırılabilir.\n\nAşağıdakilerden hangisi sözü edilen bu bölge türüne örnek gösterilemez?",
+    "options": [
+      "Büyükbaş hayvancılık bölgesi",
+      "Avrupa kültür bölgesi",
+      "Karayolları hizmet bölgesi",
+      "Maden çıkarım bölgesi",
+      "Çay üretim bölgesi"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": null
+  },
+  {
+    "number": 36,
+    "year": 2026,
+    "topic": "Bölgeler",
+    "stem": "Belirli bir amaç doğrultusunda oluşturulan bölgelerden bazılarının sınırları diğerlerine göre daha kısa bir zaman diliminde değişmektedir.\n\nAşağıdakilerden hangisi bu duruma örnek gösterilebilir?",
+    "options": [
+      "Dağlık bölge",
+      "Çöl bölgesi",
+      "İklim bölgesi",
+      "Yönetsel bölge",
+      "Alpin çayırlar bölgesi"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": null
+  },
+  {
+    "number": 37,
+    "year": 2018,
+    "topic": "Afetler",
+    "stem": "I. Sahra’nın güneyindeki ülkelerde 1984-1985 yıllarında görülen kuraklığa bağlı olarak 1 milyonun üzerinde insanın açlıktan hayatını kaybetmesi\n\nII. 2004 yılında depreme bağlı olarak gelişen ve Hint Okyanusu’nda etkili olan dev tsunaminin kıyı kesiminde 200 binden fazla insanın hayatını kaybetmesine neden olması\n\nIII. Muson Asyası’nda 2004 yılının haziran ve temmuz aylarında meydana gelen aşırı yağışlar sonucu 300 kişinin yaşamını yitirmesi ve binlerce kişinin ise çeşitli şekillerde zarar görmesi\n\nIV. Şili’de 2010 yılının şubat ayında meydana gelen 8,8 büyüklüğündeki depremde 524 kişinin hayatını kaybetmesi ve binlerce kişinin evsiz kalması\n\nFarklı zamanlarda meydana gelen yukarıdaki doğal afetlerden hangilerinin oluşumunda iklimin etkisi daha fazladır?",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 1,
+    "assetImagePath": null
+  },
+  {
+    "number": 38,
+    "year": 2019,
+    "topic": "Afetler",
+    "stem": "Büyük depremlerin her zaman olmasa da başka doğal afetleri tetikleyebildiği bilinmektedir.\n\nAşağıdaki doğal afetlerden hangisinin oluşumunda depremin böyle bir etkisi bulunmaz?",
+    "options": [
+      "Heyelan",
+      "Tsunami",
+      "Çığ",
+      "Erozyon",
+      "Kaya düşmesi"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": null
+  },
+  {
+    "number": 39,
+    "year": 2020,
+    "topic": "Afetler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": "past_figures/cografya/q039.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 40,
+    "year": 2021,
+    "topic": "Afetler",
+    "stem": "I. Deniz tabanında tortulanma oluşumu\n\nII. Volkanik aktivite sonucu gelişen sismik hareketlilik\n\nIII. İklim değişikliği sebebiyle artan kuraklık\n\nIV. Kar erimeleri sonucu toprağın suya doygun hâle gelmesi\n\nYukarıdakilerden hangileri kütle hareketlerine yol açan faktörler arasında gösterilebilir?",
+    "options": [
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "II ve IV",
+      "III ve IV"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": null
+  },
+  {
+    "number": 41,
+    "year": 2022,
+    "topic": "Afetler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/cografya/q041.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 42,
+    "year": 2023,
+    "topic": "Afetler",
+    "stem": "",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": "past_figures/cografya/q042.webp",
+    "diagramType": null,
+    "diagramCaption": ""
+  },
+  {
+    "number": 43,
+    "year": 2024,
+    "topic": "Afetler",
+    "stem": "Türkiye’de gerçekleşen afetlerle ilgili\n\nI. Kütle hareketleri en çok Yıldız Dağları’nın güneye bakan yamaçlarında gerçekleşmektedir.\n\nII. Çukurova çevresinde su baskınlarının gerçekleşme sıklığı Tuz Gölü çevresine göre azdır.\n\nIII. Tunceli ilinde çığ olaylarının gerçekleşme sıklığı Sivas iline göre daha fazladır.\n\nifadelerinden hangileri doğrudur?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correctIndex": 2,
+    "assetImagePath": null
+  },
+  {
+    "number": 44,
+    "year": 2025,
+    "topic": "Afetler",
+    "stem": "Dünyanın birçok yerinde görülen heyelanlar büyük can ve mal kayıplarına yol açmaktadır.\n\nBu afetin oluşumunda\n\nI. zeminin suya doyması,\n\nII. arazi eğiminin fazla olması,\n\nIII. tabakaların eğime dik uzanması\n\nfaktörlerinden hangileri etkilidir?",
+    "options": [
+      "Yalnız I",
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": null
+  },
+  {
+    "number": 45,
+    "year": 2026,
+    "topic": "Afetler",
+    "stem": "Afet yönetim süreci, risk yönetimi ve kriz yönetimi olarak iki alt gruba ayrılır. Risk yönetimi afet öncesi, kriz yönetimi ise afet sonrası süreçleri kapsar.\n\nBuna göre aşağıdakilerden hangisi risk yönetimi süreci konuları arasında bulunur?",
+    "options": [
+      "Arama kurtarma ve tahliye yapılması",
+      "Yaşamsal ihtiyaçların karşılanması",
+      "Geçici yerleşim alanlarının oluşturulması",
+      "Bilinçlendirme ve eğitim hizmetlerinin verilmesi",
+      "Hasar tespit süreçlerinin yönetilmesi"
+    ],
+    "correctIndex": 3,
+    "assetImagePath": null
+  }
+]

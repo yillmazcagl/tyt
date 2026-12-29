@@ -1,0 +1,6 @@
+{
+  "name": "Yılmaz TYT",
+  "description": "TYT günlük çalışma planı, ders ve hoca rehberi, kronometre, akıllı defter, deneme ve haftalık analiz ile yapay zeka destekli çalışma asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

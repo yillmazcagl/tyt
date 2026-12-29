@@ -1,0 +1,112 @@
+{
+  "entities": {
+    "DailyProgress": {
+      "title": "DailyProgress",
+      "description": "Tracks completed daily TYT study block tasks for a specific date.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "dateKey": { "type": "string", "description": "ISO date key YYYY-MM-DD" },
+        "completedTaskIds": { "type": "array", "description": "Bounded list of completed task IDs (max 30)" },
+        "completedCount": { "type": "integer", "description": "Number of completed tasks (0-30)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "dateKey", "completedTaskIds", "completedCount", "createdAt", "updatedAt"]
+    },
+    "StudySession": {
+      "title": "StudySession",
+      "description": "Recorded stopwatch study session feeding weekly analytics.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "subject": { "type": "string", "description": "Subject studied" },
+        "durationMinutes": { "type": "integer", "description": "Session duration in minutes (1-600)" },
+        "durationSeconds": { "type": "integer", "description": "Session duration in seconds (1-36000)" },
+        "dateKey": { "type": "string", "description": "ISO date key YYYY-MM-DD" },
+        "note": { "type": "string", "description": "Optional short study note" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "subject", "durationMinutes", "durationSeconds", "dateKey", "createdAt"]
+    },
+    "TrialExam": {
+      "title": "TrialExam",
+      "description": "TYT trial exam (Deneme) breakdown and net score record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "title": { "type": "string", "description": "Trial exam title" },
+        "dateKey": { "type": "string", "description": "ISO date key YYYY-MM-DD" },
+        "turkceCorrect": { "type": "integer", "description": "Turkish correct answers (0-40)" },
+        "turkceWrong": { "type": "integer", "description": "Turkish wrong answers (0-40)" },
+        "matCorrect": { "type": "integer", "description": "Math correct answers (0-40)" },
+        "matWrong": { "type": "integer", "description": "Math wrong answers (0-40)" },
+        "sosyalCorrect": { "type": "integer", "description": "Social studies correct answers (0-20)" },
+        "sosyalWrong": { "type": "integer", "description": "Social studies wrong answers (0-20)" },
+        "fenCorrect": { "type": "integer", "description": "Science correct answers (0-20)" },
+        "fenWrong": { "type": "integer", "description": "Science wrong answers (0-20)" },
+        "totalNet": { "type": "number", "description": "Computed TYT total net score (-30 to 120)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": [
+        "userId", "title", "dateKey",
+        "turkceCorrect", "turkceWrong",
+        "matCorrect", "matWrong",
+        "sosyalCorrect", "sosyalWrong",
+        "fenCorrect", "fenWrong",
+        "totalNet", "createdAt"
+      ]
+    },
+    "SmartNote": {
+      "title": "SmartNote",
+      "description": "Smart notebook (Akıllı defter) study note or saved mistake.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "title": { "type": "string", "description": "Note title" },
+        "subject": { "type": "string", "description": "Subject category" },
+        "content": { "type": "string", "description": "Note content or formula" },
+        "pinned": { "type": "boolean", "description": "Whether the note is pinned" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "title", "subject", "content", "pinned", "createdAt", "updatedAt"]
+    },
+    "TopicProgress": {
+      "title": "TopicProgress",
+      "description": "Tracks completion of a TYT syllabus topic.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "subjectId": { "type": "string", "description": "Subject identifier" },
+        "topicTitle": { "type": "string", "description": "Topic name" },
+        "completed": { "type": "boolean", "description": "Completion flag" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "subjectId", "topicTitle", "completed", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/dailyProgress/{dateKey}": {
+      "schema": "DailyProgress",
+      "description": "Per-user daily checklist completion records"
+    },
+    "/users/{userId}/studySessions/{sessionId}": {
+      "schema": "StudySession",
+      "description": "Per-user stopwatch study sessions"
+    },
+    "/users/{userId}/trialExams/{examId}": {
+      "schema": "TrialExam",
+      "description": "Per-user TYT trial exam scores"
+    },
+    "/users/{userId}/smartNotes/{noteId}": {
+      "schema": "SmartNote",
+      "description": "Per-user smart notebook entries"
+    },
+    "/users/{userId}/topicProgress/{topicId}": {
+      "schema": "TopicProgress",
+      "description": "Per-user subject topic completion records"
+    }
+  }
+}
