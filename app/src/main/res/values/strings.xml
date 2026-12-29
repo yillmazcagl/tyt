@@ -6,8 +6,8 @@
     <string name="nav_analiz">Analiz</string>
     <string name="nav_osym">ÖSYM</string>
     <string name="nav_haftalik">Haftalık</string>
-    <string name="sign_in_google">Google ile Giriş Yap</string>
-    <string name="sign_in_phone">Telefon Numarası ile Giriş</string>
+    <string name="sign_in_google">Google ile Devam Et</string>
+    <string name="sign_in_phone">Telefon Numarası ile Devam Et</string>
     <string name="sign_out">Çıkış Yap</string>
     <string name="reminders_title">Çalışma Bildirimleri</string>
     <string name="daily_plan_title">Günlük programım</string>
